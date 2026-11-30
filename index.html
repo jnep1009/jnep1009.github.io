@@ -173,7 +173,7 @@ pre{background:#08090b;border:1px solid var(--line);border-radius:14px;padding:1
 .qs b{color:var(--ink);font-weight:500}
 footer{border-top:1px solid var(--line);padding:28px 0 48px;font:13px var(--mono);color:var(--mute)}
 @media(max-width:900px){.opts{grid-template-columns:minmax(0,1fr)}.tok,.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}.globe{justify-self:center;max-width:440px}.work{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}h1.nm{margin-inline:auto}.bio p:nth-child(-n+2){display:inline}.bio p:first-child::after{content:" "}.bio p:nth-child(3){margin-top:10px}.globe{justify-self:center;max-width:440px}.work{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.ref thead{display:none}.ref tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}.ref td{border:0;padding:3px 0;white-space:normal!important}.ref td::before{content:attr(data-l);display:block;font:12.5px var(--mono);color:var(--mute)}}
 @media(prefers-reduced-motion:reduce){.dot{animation:none}.shot,.ghost{transform:none!important;transition:none}}
 /* about */
@@ -706,6 +706,7 @@ tick();setInterval(tick,30000);
 const ROWS=34,FS=23,BASE=23.5,SS=6;
 const NF='px "Kanit","Instrument Sans","Thonburi","Leelawadee UI",sans-serif',NAMES=[['June Punkasem','600 semi-expanded '+FS*SS+'px "Archivo","Instrument Sans",sans-serif',0,.5,1,23],['จูน ปุญเกษม','600 '+FS*1.04*SS+NF,.3,.42]];
 let maps=[],pts=[],cols=0,cell=4,cur=0,N=0,padX=0,padT=0,cvH=0,q=1,D=null,nt=0,nlast=0,going=0,nxt=0,intro=0;
+const mqN=matchMedia('(max-width:720px)');
 const raster=()=>{const off=document.createElement('canvas'),ox=off.getContext('2d',{willReadFrequently:true});
 const setf=(f,ls)=>{ox.font=f;if('letterSpacing' in ox)ox.letterSpacing=ls*SS+'px'};
 /* snap: draw glyph by glyph with each left ink edge on the dot grid, so every stem gets the same number of dots */
@@ -717,6 +718,8 @@ let d=ox.getImageData(0,0,w,h).data;const m=new Uint8Array(cols*ROWS),p=[];
 if(/[\u0E38-\u0E3A]/.test(t)){ox.clearRect(0,0,w,h);ox.fillText(t.replace(/[\u0E38-\u0E3A]/g,''),SS,BASE*SS);const b=ox.getImageData(0,0,w,h).data,o=new Uint8ClampedArray(b),dy=Math.round(SS*1.15)*w*4;
 for(let i=3;i<d.length;i+=4){const mk=d[i]-b[i];if(mk>0&&i+dy<d.length)o[i+dy]=Math.max(o[i+dy],mk)}d=o}
 for(let c=0;c<cols;c++)for(let r=0;r<ROWS;r++){let a=0;for(let y=0;y<SS;y++)for(let x=0;x<SS;x++)a+=d[((r*SS+y)*w+c*SS+x)*4+3];if(a/(SS*SS*255)>th){m[r*cols+c]=1;p.push(c,r)}}
+/* phones: center each name in the grid */
+if(mqN.matches){let a=cols,b=-1;for(let i=0;i<p.length;i+=2){if(p[i]<a)a=p[i];if(p[i]>b)b=p[i]}const sh=Math.floor((cols-1-b-a)/2);if(b>=0&&sh>0){m.fill(0);for(let i=0;i<p.length;i+=2){p[i]+=sh;m[p[i+1]*cols+p[i]]=1}}}
 pts.push(p);return m});
 N=Math.max(pts[0].length,pts[1].length)/2;const f=()=>new Float32Array(N);D={sc:f(),sr:f(),tc:f(),tr:f(),jx:f(),jy:f(),s:f(),v:f(),dl:f()};
 for(let i=0;i<N;i++){D.jx[i]=Math.random()*70-35;D.jy[i]=40+Math.random()*60}};
@@ -739,7 +742,7 @@ nx.globalAlpha=1};
 const still=()=>{nx.clearRect(0,0,cols*cell+2*padX,cvH);nx.globalAlpha=1;nx.fillStyle='#fff';const B=maps[cur],sq=cell*.7,o=(cell-sq)/2;
 for(let r=0;r<ROWS;r++)for(let c=0;c<cols;c++)if(B[r*cols+c])nx.fillRect(padX+c*cell+o,padT+r*cell+o,sq,sq)};
 const fit=()=>{if(!cols)return;const w=nh.parentElement.clientWidth;cell=Math.max(1.35,Math.min(3.05,w/cols));q=cell/3.05;
-padX=Math.round(Math.max(0,Math.min(32,nh.getBoundingClientRect().left)));padT=Math.round(60*q);
+nh.style.width=cols*cell+'px';nh.style.height=ROWS*cell+'px';padX=Math.round(Math.max(0,Math.min(32,nh.getBoundingClientRect().left)));padT=Math.round(60*q);
 const dp=Math.min(devicePixelRatio||1,2),W=cols*cell+2*padX;cvH=ROWS*cell+padT+Math.round(14*q);
 nh.style.width=cols*cell+'px';nh.style.height=ROWS*cell+'px';
 nm.style.left=-padX+'px';nm.style.top=-padT+'px';nm.style.width=W+'px';nm.style.height=cvH+'px';nm.width=Math.round(W*dp);nm.height=Math.round(cvH*dp);nx.setTransform(dp,0,0,dp,0,0);
@@ -751,6 +754,7 @@ const fontsIn=document.fonts?Promise.all([document.fonts.load('600 semi-expanded
 Promise.race([fontsIn,new Promise(r=>setTimeout(r,2500))]).catch(()=>{}).then(()=>{raster();
 if(reduce){fit()}else{intro=1;nxt=0;pair(0,0);fit();run()/*intro*/}});
 const nmSizer=new ResizeObserver(fit);nmSizer.observe(nh.parentElement);
+const reN=()=>{if(!N)return;if(going){setTimeout(reN,300);return}raster();fit()};mqN.addEventListener('change',reN);
 setInterval(flip,10000);nh.addEventListener('click',flip);}
 
 
