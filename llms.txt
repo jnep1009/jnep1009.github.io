@@ -1,0 +1,41 @@
+# June Punkasem
+
+> Product designer and builder. Design lead at Kalshi. Previously Coinbase, Microsoft, and Piepacker.
+
+Originally from Bangkok, Thailand, I took a slightly unconventional route into tech. I studied geography, made maps, analyzed cities, and learned to code back when vanilla JavaScript was actually the default.
+
+Somewhere along the way, I realized that what fascinated me wasn't just how the world worked, but how I could make it work a little better.
+
+That brought me to Seattle to study Human Centered Design & Engineering at the University of Washington, and eventually into a career in design.
+
+I've designed data platforms at Microsoft, helped build a cloud gaming startup at Jam.gg, and led design for Coinbase Advanced, growing from an individual contributor into a staff designer and design manager.
+
+These days, I'm back in builder mode at Kalshi, creating new ways for people to trade. My days are a mix of product strategy, design, prototyping, debating what to build next, and occasionally pushing PRs.
+
+I like being close to the actual product, regardless of what my job title says.
+
+## Experience
+
+- Kalshi, Design lead, 2026 – Now. Building from zero to one.
+- Coinbase, Staff product designer & manager, 2022 – 2026. Leading, designing, and scaling.
+- Microsoft, Senior designer, 2018 – 2022. Thinking in systems.
+- Jam.gg, 2019 – 2022. Learning to build from scratch.
+
+## Selected work
+
+- Kalshi Invest (Kalshi, 0 → 1, 2026): https://kalshi.com/
+- Kalshi Pro (Kalshi, 0 → 1, 2026): https://kalshi.com/pro
+- Mobile Trade Vision (Coinbase, V2 redesign, 2024): case study coming soon
+- Coinbase Advanced 2.0 (Coinbase, system redesign, 2025): case study coming soon
+- [Piepacker](https://junethanaon.com/work/piepacker.md) (Piepacker · Y Combinator ’20 · 2020): A social cloud gaming platform for playing multiplayer retro games and hanging out with friends.
+- [Power BI × Teams](https://junethanaon.com/work/power-bi-teams.md) (Microsoft · 0 → 1 · 2020): A collaborative analytics experience.
+- [Mapsenger](https://junethanaon.com/work/mapsenger.md) (Student project · 2017): A real-time, map-based messenger that won two awards and funding from the UW Foster School of Business.
+- [Moment Brew](https://junethanaon.com/work/moment-brew.md) (Student project · 2018): Smartphone-based AR for capturing and sharing special coffee moments.
+
+## Links
+
+- Website: https://junethanaon.com/
+- Resume (PDF): https://junethanaon.com/files/june-punkasem-resume.pdf
+- LinkedIn: https://www.linkedin.com/in/junethanaon/
+- Instagram: https://www.instagram.com/jnethana
+- X: https://x.com/jnethana

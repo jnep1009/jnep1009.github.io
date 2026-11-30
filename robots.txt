@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://junethanaon.com/sitemap.xml
