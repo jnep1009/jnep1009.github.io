@@ -751,7 +751,7 @@ const fontsIn=document.fonts?Promise.all([document.fonts.load('600 semi-expanded
 Promise.race([fontsIn,new Promise(r=>setTimeout(r,2500))]).catch(()=>{}).then(()=>{raster();
 if(reduce){fit()}else{intro=1;nxt=0;pair(0,0);fit();run()/*intro*/}});
 const nmSizer=new ResizeObserver(fit);nmSizer.observe(nh.parentElement);
-setInterval(flip,30000);nh.addEventListener('click',flip);}
+setInterval(flip,10000);nh.addEventListener('click',flip);}
 
 
 /* "Work 🫡" heading: same dot grid, font, and stem snapping as the name; the emoji keeps its colours.
