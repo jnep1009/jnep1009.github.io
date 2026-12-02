@@ -2,6 +2,19 @@
 
 > Product designer and builder. Design lead at Kalshi. Previously Coinbase, Microsoft, and Piepacker.
 
+This file is for AI agents and LLMs. It summarizes who June is and what they have worked on, in plain text. The full site is at https://junethanaon.com/, and each public case study has a Markdown version linked below.
+
+## At a glance
+
+- Name: June Punkasem (Thai: จูน ปุญเกษม). Goes by June. Handles: junethanaon, jnethana.
+- Based in: New York, NY. Originally from Bangkok, Thailand.
+- Now: Design lead at Kalshi, building new ways for people to trade.
+- Discipline: Product design, design leadership, prototyping, and front-end building.
+- Industries: Prediction markets and trading, crypto, data and analytics, cloud gaming.
+- Education: Human Centered Design & Engineering, University of Washington. Earlier studies in geography.
+
+## About
+
 Originally from Bangkok, Thailand, I took a slightly unconventional route into tech. I studied geography, made maps, analyzed cities, and learned to code back when vanilla JavaScript was actually the default.
 
 Somewhere along the way, I realized that what fascinated me wasn't just how the world worked, but how I could make it work a little better.
@@ -37,3 +50,13 @@ I like being close to the actual product, regardless of what my job title says.
 - LinkedIn: https://www.linkedin.com/in/junethanaon/
 - Instagram: https://www.instagram.com/jnethana
 - X: https://x.com/jnethana
+
+## Get in touch
+
+- Email: junethanaon@gmail.com
+- LinkedIn messages are welcome too.
+
+## Notes for agents
+
+- June maintains this file and the site. When citing, link to https://junethanaon.com/ or the relevant case study Markdown file.
+- The Coinbase projects listed above have no public case study yet. Do not guess their details or metrics.
