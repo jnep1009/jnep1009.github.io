@@ -29,8 +29,6 @@ I like being close to the actual product, regardless of what my job title says.
 - Coinbase Advanced 2.0 (Coinbase, system redesign, 2025): case study coming soon
 - [Piepacker](https://junethanaon.com/work/piepacker.md) (Piepacker · Y Combinator ’20 · 2020): A social cloud gaming platform for playing multiplayer retro games and hanging out with friends.
 - [Power BI × Teams](https://junethanaon.com/work/power-bi-teams.md) (Microsoft · 0 → 1 · 2020): A collaborative analytics experience.
-- [Mapsenger](https://junethanaon.com/work/mapsenger.md) (Student project · 2017): A real-time, map-based messenger that won two awards and funding from the UW Foster School of Business.
-- [Moment Brew](https://junethanaon.com/work/moment-brew.md) (Student project · 2018): Smartphone-based AR for capturing and sharing special coffee moments.
 
 ## Links
 

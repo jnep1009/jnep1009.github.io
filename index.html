@@ -143,7 +143,7 @@ h3{font-size:20px;letter-spacing:-.015em;margin:0 0 6px;font-weight:600}
 .shot{position:absolute;transition:transform .1s linear;will-change:transform}
 .mt .shot{width:104%;left:-10%;top:17%;transform:translateY(calc((1 - var(--p)) * 90px)) rotate(calc((1 - var(--p)) * 8deg))}
 .adv .shot{width:124%;left:7.7%;top:36%;border-radius:20px;border:4px solid #fff;overflow:hidden;box-shadow:0 40px 30px -13px rgba(0,0,0,.25);transform:translate(calc((1 - var(--p)) * 70px),calc((1 - var(--p)) * 60px))}
-.item{display:flex;flex-direction:column;gap:16px;text-decoration:none;perspective:1100px}
+.item{display:flex;flex-direction:column;gap:16px;text-decoration:none;perspective:1100px}.item[hidden]{display:none}div.item{cursor:default}
 .card{will-change:transform;clip-path:inset(0 round 20px)}
 .card::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to top,rgba(6,7,9,.66),rgba(6,7,9,.22) 24%,rgba(6,7,9,0) 42%)}
 .ttl{position:absolute;left:6.5%;right:6.5%;bottom:6.5%;z-index:2;color:#fff}
@@ -347,22 +347,22 @@ figure.solo{margin:0}
 <section class="band wrap" id="work">
 <h2 class="dh" id="wkh"><span class="sr">Work 🫡</span><canvas aria-hidden="true"></canvas></h2>
 <div class="work">
-<a class="item" href="https://kalshi.com/" target="_blank" rel="noopener"><div class="card vid" data-scroll>
+<div class="item"><div class="card vid" data-scroll>
 <video data-depth=".4" src="img/kalshi-invest.mp4" poster="img/kalshi-invest.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Kalshi Invest app on a phone: stock list, NVIDIA chart, analyst rating, and buy flow"></video>
 <div class="ttl" data-depth="1.3"><h3>Kalshi Invest</h3><div class="t">Kalshi<i>•</i>0 → 1<i>•</i>2026</div></div>
-</div></a>
+</div></div>
 <a class="item" href="https://kalshi.com/pro" target="_blank" rel="noopener"><div class="card pro" data-scroll>
 <img class="cover" data-depth=".5" src="img/kalshi-pro.webp" alt="Kalshi Pro on a wall-mounted display: BTC perpetual chart, order book, and order form" width="1790" height="1268" loading="lazy">
 <div class="ttl" data-depth="1.3"><h3>Kalshi Pro</h3><div class="t">Kalshi<i>•</i>0 → 1<i>•</i>2026</div></div>
 </div></a>
-<a class="item" href="#work"><div class="card vid mtv" data-scroll>
+<div class="item"><div class="card vid mtv" data-scroll>
 <video data-depth=".4" src="img/mobile-trade-vision.mp4" poster="img/mobile-trade-vision.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Coinbase Advanced mobile launch video: the new trade screen, order book, charts, and order management"></video>
 <div class="ttl" data-depth="1.3"><h3>Mobile Trade Vision</h3><div class="t">Coinbase<i>•</i>V2 redesign<i>•</i>2024</div></div>
-</div></a>
-<a class="item" href="#work"><div class="card adv2" data-scroll>
+</div></div>
+<div class="item"><div class="card adv2" data-scroll>
 <img class="advimg" data-depth=".5" src="img/coinbase-adv.webp" alt="Coinbase Advanced on a laptop: BTC perpetual chart, order book, positions, and order form" width="1333" height="1329" loading="lazy">
 <div class="ttl" data-depth="1.3"><h3>Coinbase Advanced 2.0</h3><div class="t">Coinbase<i>•</i>System redesign<i>•</i>2025</div></div>
-</div></a>
+</div></div>
 <a class="item" href="#piepacker" data-case="piepacker"><div class="card old" data-scroll>
 <img class="oimg" data-depth=".5" src="img/piepacker.webp" alt="Piepacker logo next to a tablet showing a retro fighting game" width="1438" height="1438" loading="lazy">
 <div class="ttl" data-depth="1.3"><h3>Piepacker</h3><div class="t">Piepacker<i>•</i>Y Combinator ’20<i>•</i>2020</div></div>
@@ -371,11 +371,11 @@ figure.solo{margin:0}
 <img class="oimg" data-depth=".5" src="img/msft-pbi.webp" alt="Power BI and Teams: a Teams meeting with a Power BI sales report open beside the video tiles" width="1400" height="1400" loading="lazy">
 <div class="ttl" data-depth="1.3"><h3>Power BI × Teams</h3><div class="t">Microsoft<i>•</i>0 → 1<i>•</i>2020</div></div>
 </div></a>
-<a class="item" href="#mapsenger" data-case="mapsenger"><div class="card old" data-scroll>
+<a class="item" href="#mapsenger" data-case="mapsenger" hidden><div class="card old" data-scroll>
 <img class="oimg" data-depth=".5" src="img/mapsenger.webp" alt="Mapsenger logo next to two phones: a group chat and a map of places to meet" width="1438" height="1438" loading="lazy">
 <div class="ttl" data-depth="1.3"><h3>Mapsenger</h3><div class="t">Student project<i>•</i>2017</div></div>
 </div></a>
-<a class="item" href="#moment-brew" data-case="moment-brew"><div class="card old" data-scroll>
+<a class="item" href="#moment-brew" data-case="moment-brew" hidden><div class="card old" data-scroll>
 <img class="oimg" data-depth=".5" src="img/moment-brew.webp" alt="Moment Brew logo next to two phones showing AR drawings on a coffee cup" width="1438" height="1438" loading="lazy">
 <div class="ttl" data-depth="1.3"><h3>Moment Brew</h3><div class="t">Student project<i>•</i>2018</div></div>
 </div></a>
@@ -482,10 +482,10 @@ figure.solo{margin:0}
 <section class="cs">
 <div class="fig"><img src="img/old/pbi/Dribbble_Shot.webp" width="1920" height="1080" alt="Power BI reports and charts shared in Teams chats and meetings" loading="lazy"></div>
 </section>
-<a class="nx" href="#mapsenger" data-case="mapsenger"><span>Next project</span><b>Mapsenger →</b></a>
+<a class="nx" href="#piepacker" data-case="piepacker"><span>Next project</span><b>Piepacker →</b></a>
 </div>
 </article>
-<article class="case" id="case-mapsenger" data-slug="mapsenger" aria-labelledby="h-mapsenger" aria-hidden="true" inert>
+<article class="case" id="case-mapsenger" data-slug="mapsenger" data-hidden aria-labelledby="h-mapsenger" aria-hidden="true" inert>
 <div class="cbar"><button class="btn back" type="button"><span>← Back</span></button></div>
 <div class="cin">
 <header>
@@ -572,7 +572,7 @@ figure.solo{margin:0}
 <a class="nx" href="#moment-brew" data-case="moment-brew"><span>Next project</span><b>Moment Brew →</b></a>
 </div>
 </article>
-<article class="case" id="case-moment-brew" data-slug="moment-brew" aria-labelledby="h-moment-brew" aria-hidden="true" inert>
+<article class="case" id="case-moment-brew" data-slug="moment-brew" data-hidden aria-labelledby="h-moment-brew" aria-hidden="true" inert>
 <div class="cbar"><button class="btn back" type="button"><span>← Back</span></button></div>
 <div class="cin">
 <header>
