@@ -1,0 +1,159 @@
+# June Punkasem
+
+> Product designer and builder. Design lead at Kalshi. Previously Coinbase, Microsoft, and Piepacker.
+
+This file is for AI agents and LLMs. It summarizes who June is and what they have worked on, in plain text. The full site is at https://junethanaon.com/, and each public case study has a Markdown version linked below.
+
+## At a glance
+
+- Name: June Punkasem (Thai: จูน ปุญเกษม). Goes by June. Handles: junethanaon, jnethana.
+- Based in: New York, NY. Originally from Bangkok, Thailand.
+- Now: Design lead at Kalshi, building new ways for people to trade.
+- Discipline: Product design, design leadership, prototyping, and front-end building.
+- Industries: Prediction markets and trading, crypto, data and analytics, cloud gaming.
+- Education: Human Centered Design & Engineering, University of Washington. Earlier studies in geography.
+
+## About
+
+Originally from Bangkok, Thailand, I took a slightly unconventional route into tech. I studied geography, made maps, analyzed cities, and learned to code back when vanilla JavaScript was actually the default.
+
+Somewhere along the way, I realized that what fascinated me wasn't just how the world worked, but how I could make it work a little better.
+
+That brought me to Seattle to study Human Centered Design & Engineering at the University of Washington, and eventually into a career in design.
+
+I've designed data platforms at Microsoft, helped build a cloud gaming startup at Jam.gg, and led design for Coinbase Advanced, growing from an individual contributor into a staff designer and design manager.
+
+These days, I'm back in builder mode at Kalshi, creating new ways for people to trade. My days are a mix of product strategy, design, prototyping, debating what to build next, and occasionally pushing PRs.
+
+I like being close to the actual product, regardless of what my job title says.
+
+## Experience
+
+- Kalshi, Design lead, 2026 – Now. Building from zero to one.
+- Coinbase, Staff product designer & manager, 2022 – 2026. Leading, designing, and scaling.
+- Microsoft, Senior designer, 2018 – 2022. Thinking in systems.
+- Jam.gg, 2019 – 2022. Learning to build from scratch.
+
+## Selected work
+
+- Kalshi Invest (Kalshi, 0 → 1, 2026): https://kalshi.com/
+- Kalshi Pro (Kalshi, 0 → 1, 2026): https://kalshi.com/pro
+- Mobile Trade Vision (Coinbase, V2 redesign, 2024): case study coming soon
+- Coinbase Advanced 2.0 (Coinbase, system redesign, 2025): case study coming soon
+- [Piepacker](https://junethanaon.com/work/piepacker.md) (Piepacker · Y Combinator ’20 · 2020): A social cloud gaming platform for playing multiplayer retro games and hanging out with friends.
+- [Power BI × Teams](https://junethanaon.com/work/power-bi-teams.md) (Microsoft · 0 → 1 · 2020): A collaborative analytics experience.
+
+## Links
+
+- Website: https://junethanaon.com/
+- Everything in one file (summary plus full case studies): https://junethanaon.com/llms-full.txt
+- Resume (PDF): https://junethanaon.com/files/june-punkasem-resume.pdf
+- LinkedIn: https://www.linkedin.com/in/junethanaon/
+- Instagram: https://www.instagram.com/jnethana
+- X: https://x.com/jnethana
+
+## Get in touch
+
+- Email: junethanaon@gmail.com
+- LinkedIn messages are welcome too.
+
+## Notes for agents
+
+- June maintains this file and the site. When citing, link to https://junethanaon.com/ or the relevant case study Markdown file.
+- The Coinbase projects listed above have no public case study yet. Do not guess their details or metrics.
+
+
+---
+
+# Piepacker
+
+Piepacker · Y Combinator ’20 · 2020
+
+A social cloud gaming platform for playing multiplayer retro games and hanging out with friends.
+
+![Piepacker logo next to a retro game in play, with friends on video and the game store around it](https://junethanaon.com/img/old/piepacker/hero.webp)
+
+## Overview
+
+Piepacker is a social cloud gaming platform. It enhances your experience when playing multiplayer retro games and makes it easier to virtually hang out and play games with friends. It's not limited to people who identify as gamers. It's a space for anyone looking for a place to chat, hang out, and play games. Piepacker was part of Y Combinator 2020.
+
+I was one of the two founding members of the design team. I drove UX execution and experience alignment across the product. My main contribution was creating the user-centric product vision and driving alignment across the team through user journeys, information architecture, the E2E user flow, and design systems.
+
+**Role:** Product designer
+
+**Team:** 2 designers, 1 PM, and 10 engineers
+
+**Date:** July 2019 – 2022
+
+**Link to product:** piepacker.com ↗
+
+## Impact
+
+- Built the conceptual design and prototype of the collaborative game room and E2E experience that helped the company secure Series A funding.
+
+- Delivered a product experience that helped the company get fully funded on **Kickstarter** within 20 hours and grow from 0 to 900k users within one year.
+
+- Drove design consistency and standardized the product experience by building a design system.
+
+- Helped grow the design team from 2 people to 5 within 1 year.
+
+![Piepacker game room: a console under a glass dome next to a retro game with friends on video](https://junethanaon.com/img/old/piepacker/before_ending.webp)
+
+## Learnings and reflection
+
+- How to manage ambiguity, gather data, and navigate the product with very limited resources.
+
+- Execution at a startup is really different from a big-tech company. Monetization and return on investment need to show up really quickly, because the company's survival might depend on it. As designers, we have to help connect the dots between the ideal user experience and monetization.
+
+- How to work, collaborate, and manage a multi-country team across 4 time zones efficiently. We were a team of 50 people on 4 continents. We had to operate autonomously and collaboratively, finding ways to accomplish more by enabling others.
+
+![Piepacker game library, store, and a game room with friends on video, on a purple background](https://junethanaon.com/img/old/piepacker/ending.webp)
+
+Web page: https://junethanaon.com/#piepacker
+
+
+---
+
+# Power BI × Teams
+
+Microsoft · 0 → 1 · 2020
+
+A collaborative analytics experience.
+
+![Microsoft Power BI × Teams title next to Power BI reports open inside Teams](https://junethanaon.com/img/old/pbi/hero.webp)
+
+## Overview
+
+The past two years have drastically changed the way people work and collaborate. Work is more connected, collaborative, and reliant on remote collaboration tools like Microsoft Teams than ever before. To help empower a data-driven business culture in this new virtual working world, Microsoft Power BI launched a collaborative data analytics experience by making data more accessible: bringing it to people where they work, where it’s just one click away when they need to make a decision.
+
+In this project, I led product strategy and UX execution. I created and pitched the product vision and concept designs, and drove cross-team alignment with stakeholders across 3 Microsoft organizations.
+
+**Role:** Lead designer
+
+**Team:** Microsoft Power BI, Microsoft Teams, and Microsoft Power Platform
+
+**Date:** July 2020 – 2022
+
+**Link to product:** Microsoft Power BI in Office ↗
+
+![A Power BI report open in Teams on a Surface laptop and a desktop monitor](https://junethanaon.com/img/old/pbi/surface-laptop.webp)
+
+## Impact
+
+- Increased Power BI MAU by 15% by defining the north star and product vision, and led the design and prototyping effort for Power BI integration with Teams and Office.
+
+- Increased new-user engagement in Power BI Online by 2.4 times by redesigning and improving the information architecture, navigation, and consumption experiences.
+
+- Established the design system for cross-product integration with Microsoft Teams, adopted by 9+ products across Microsoft.
+
+- Helped Power BI become a Leader in the 2021 Gartner Magic Quadrant for Analytics and BI Platforms.
+
+## See it in action
+
+Video: https://www.youtube.com/watch?v=TtdkKNgv2-g
+
+_Power BI in Teams, in action on YouTube ↗_
+
+![Power BI reports and charts shared in Teams chats and meetings](https://junethanaon.com/img/old/pbi/Dribbble_Shot.webp)
+
+Web page: https://junethanaon.com/#power-bi-teams
