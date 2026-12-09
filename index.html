@@ -868,8 +868,8 @@ const TRIP=[['Bangkok',['img/trip-bkk-1.webp','img/trip-bkk-4.webp','img/trip-bk
 const PIX=TRIP.map(()=>0);
 const lonOf=p=>Math.atan2(p[0],p[2]);
 const ang=(a,b)=>Math.acos(Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])));
-/* the UFO: it stays out of sight while a city's photos are up (30 s, photos change every 10 s), then takes off,
-   flies to another city picked at random, lands, and fades out. Every city comes up once before any repeats. */
+/* the UFO: it hovers over a city while that city's photos are up (30 s, photos change every 10 s), then takes off
+   and flies to another city picked at random, and lands there. Every city comes up once before any repeats. */
 const REST=30000,cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],nrm=a=>{const l=Math.hypot(a[0],a[1],a[2])||1;return[a[0]/l,a[1]/l,a[2]/l]},dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],mix=(a,b,ka,kb)=>[a[0]*ka+b[0]*kb,a[1]*ka+b[1]*kb,a[2]*ka+b[2]*kb];
 let cur=NS-1,nxt=NS-1,fly=1,pt=0,bag=[],P=nrm(slerp(SEA,NYC,.55)),Hd=nrm(cross(cross(P,NYC),P)),vv=.3,d0=ang(SEA,NYC),alt=1.1,va=0,T=0;const trail=[];
 const pick=()=>{if(!bag.length){bag=ST.map((_,i)=>i).filter(i=>i!==cur);for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}}return bag.pop()};
@@ -877,8 +877,8 @@ const depart=i=>{nxt=i;fly=1;pt=0;d0=Math.max(.01,ang(P,ST[i]))};
 const state=()=>fly?{pos:P}:{pos:ST[cur],at:cur,u:pt/REST};
 function fl(dt,run){const s=dt/1000;
 if(run&&!fly){pt+=dt;if(pt>=REST)depart(pick())}
-va+=((fly?1:0)-va)*(1-Math.exp(-dt/(fly?160:300)));
-if(!fly)return;
+va+=(1-va)*(1-Math.exp(-dt/300));
+if(!fly){alt=1.035+.012*Math.sin(T/650);return}
 const C=ST[nxt],dist=ang(P,C);
 if(dist<.012){cur=nxt;fly=0;pt=0;P=C;vv=0;alt=1.03;return}
 vv+=(Math.max(.07,Math.min(.34,dist*1.6))-vv)*(1-Math.exp(-dt/400));
@@ -917,10 +917,10 @@ ctx.globalAlpha=1}
 ctx.textAlign='start';ctx.textBaseline='alphabetic';
 card(S);
 }
-const pc=box.querySelector('.pcard'),pph=pc.querySelector('.ph'),pnm=pc.querySelector('span'),psp=pc.querySelector('.spots');let pAt=-1,hov=0,pT=0,pin=-1;
+const pc=box.querySelector('.pcard'),pph=pc.querySelector('.ph'),pnm=pc.querySelector('span'),psp=pc.querySelector('.spots');let pAt=-1,hov=0,pT=0,pin=-1,pinT=0;
 const setPh=src=>{pph.style.backgroundImage=src?'url('+src+')':'';pph.textContent=src?'':'photo\nsoon';pph.style.whiteSpace='pre';pph.classList.remove('in');void pph.offsetWidth;if(src)pph.classList.add('in')};
 const warm=new Set(),preload=i=>{if(warm.has(i))return;warm.add(i);for(const f of TRIP[i][1]){const m=new Image();m.src=f}};
-pc.addEventListener('pointerenter',()=>hov=1);pc.addEventListener('pointerleave',()=>hov=0);pc.addEventListener('pointerdown',e=>e.stopPropagation());
+pc.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hov=1});pc.addEventListener('pointerleave',()=>hov=0);pc.addEventListener('pointerdown',e=>e.stopPropagation());
 function card(S){if(pin>=0)S={at:pin,rest:1};const show=S.at!==undefined&&(S.rest||(S.u>.03&&S.u<.96));let q=null;
 if(show){q=proj(ST[S.at]);if(q[2]<.25)q=null}
 if(!q){pc.classList.remove('on');hov=0;return}
@@ -930,6 +930,7 @@ const x=Math.max(62,Math.min(W-62,q[0])),y=Math.max(176,q[1]);pc.style.left=x+'p
 let last=performance.now();
 function loop(t){const dt=Math.min(64,t-last);last=t;T+=dt;
 if(pin>=0&&pin!==(fly?nxt:cur))depart(pin);
+if(pin>=0&&!fly&&cur===pin){pinT+=dt;if(pinT>REST){pin=-1;pAt=-1;pt=REST}}else pinT=0;
 fl(dt,!drag&&pin<0&&hold<=0&&!hov);
 if(drag){hold-=dt}else if(pin>=0){let d=lonOf(ST[pin])-rot;d=Math.atan2(Math.sin(d),Math.cos(d));rot+=d*(1-Math.exp(-dt/260))}else if(hold>0||hov){hold-=dt}else{let d=lonOf(state().pos)-(!fly&&cur==NS-1?.25:0)-rot;d=Math.atan2(Math.sin(d),Math.cos(d));const m=.00075*dt;rot+=Math.max(-m,Math.min(m,d*(1-Math.exp(-dt/700))))}
 draw();requestAnimationFrame(loop)}
